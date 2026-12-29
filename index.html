@@ -1,0 +1,398 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#170d2b">
+    <meta name="description" content="A magical New Year 2027 surprise made with love for my favourite bestie.">
+
+    <title>Happy New Year 2027, Bestie! 💗</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background effects -->
+    <div class="stars" id="stars"></div>
+    <div class="floating-hearts" id="hearts"></div>
+    <canvas id="fireworks"></canvas>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <a href="#home" class="logo">For My Bestie <span>♡</span></a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav id="navigation">
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="#memories" class="nav-link">Memories</a>
+            <a href="#letter" class="nav-link">Letter</a>
+            <a href="#reasons" class="nav-link">Reasons</a>
+            <a href="#wishes" class="nav-link">Wishes</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- PAGE 1: GRAND SURPRISE -->
+        <section class="page hero" id="home">
+
+            <div class="hero-content">
+                <div class="eyebrow">
+                    ✨ A SPECIAL LITTLE GIFT FOR YOU ✨
+                </div>
+
+                <p class="small-heading">To my favourite person...</p>
+
+                <h1>
+                    HAPPY NEW YEAR
+                    <span class="year">2027</span>
+                    <span class="bestie">MY BESTIE! 💗</span>
+                </h1>
+
+                <p class="hero-subtitle">
+                    A little surprise made with lots of love.
+                    Because someone as special as you deserves something magical.
+                </p>
+
+                <a href="#memories" class="primary-btn">
+                    Open Your Surprise <span>♡</span>
+                </a>
+
+                <p class="scroll-hint">SCROLL DOWN TO EXPLORE ↓</p>
+            </div>
+
+            <div class="moon"></div>
+
+            <div class="hero-decoration decoration-one">✦</div>
+            <div class="hero-decoration decoration-two">✧</div>
+            <div class="hero-decoration decoration-three">♡</div>
+        </section>
+
+
+        <!-- PAGE 2: OUR MEMORIES -->
+        <section class="page memories-section" id="memories">
+
+            <div class="section-heading">
+                <span class="eyebrow">A LITTLE TRIP DOWN MEMORY LANE</span>
+
+                <h2>Some memories,<br>
+                    <span>one million smiles.</span>
+                </h2>
+
+                <p>
+                    Every picture has a story, and every story has you in it.
+                    Here are some moments I never want to forget.
+                </p>
+            </div>
+
+            <div class="memory-grid">
+
+                <!-- Replace images in the images folder with your own photos -->
+
+                <article class="polaroid">
+                    <img src="images/memory1.jpg"
+                         alt="Our first special memory"
+                         loading="lazy">
+                    <p>One of my favourite moments 💗</p>
+                </article>
+
+                <article class="polaroid tilted">
+                    <img src="images/memory2.jpg"
+                         alt="A happy moment together"
+                         loading="lazy">
+                    <p>Smiles that never get old ✨</p>
+                </article>
+
+                <article class="polaroid">
+                    <img src="images/memory3.jpg"
+                         alt="A memorable day"
+                         loading="lazy">
+                    <p>Just us being us 🌷</p>
+                </article>
+
+                <article class="polaroid tilted">
+                    <img src="images/memory4.jpg"
+                         alt="A friendship memory"
+                         loading="lazy">
+                    <p>A moment worth keeping ♡</p>
+                </article>
+
+                <article class="polaroid">
+                    <img src="images/memory5.jpg"
+                         alt="A fun memory"
+                         loading="lazy">
+                    <p>Happiness looks like this 🦋</p>
+                </article>
+
+                <article class="polaroid tilted">
+                    <img src="images/memory6.jpg"
+                         alt="A beautiful memory"
+                         loading="lazy">
+                    <p>Another unforgettable day 🌙</p>
+                </article>
+
+                <article class="polaroid">
+                    <img src="images/memory7.jpg"
+                         alt="A special friendship moment"
+                         loading="lazy">
+                    <p>Forever a favourite ✨</p>
+                </article>
+
+                <article class="polaroid tilted">
+                    <img src="images/memory8.jpg"
+                         alt="A lovely moment together"
+                         loading="lazy">
+                    <p>More memories to come! 💕</p>
+                </article>
+
+            </div>
+
+            <div class="section-footer">
+                <p>And this is only the beginning... ♡</p>
+            </div>
+
+        </section>
+
+
+        <!-- PAGE 3: LETTER -->
+        <section class="page letter-section" id="letter">
+
+            <div class="section-heading">
+                <span class="eyebrow">A FEW WORDS FROM MY HEART</span>
+
+                <h2>To My <span>Favourite Human</span> 💌</h2>
+
+                <p>Some feelings deserve more than just a simple text.</p>
+            </div>
+
+            <div class="letter-card">
+
+                <div class="letter-top">
+                    <span>♡ A LETTER FOR YOU ♡</span>
+                    <span>01 / 01 / 2027</span>
+                </div>
+
+                <div class="letter-content">
+                    <p class="letter-greeting">Dear Bestie,</p>
+
+                    <p>
+                        As another beautiful year begins, I just want to
+                        remind you how grateful I am to have you in my life.
+                    </p>
+
+                    <p>
+                        Thank you for being the person who makes ordinary
+                        moments feel extraordinary. Thank you for the laughs,
+                        the random conversations, the silly jokes, and all
+                        those little things that make our friendship special.
+                    </p>
+
+                    <p>
+                        Life isn't always perfect, but having someone like
+                        you around makes everything a little brighter.
+                        I hope you never forget how important you are.
+                    </p>
+
+                    <p>
+                        In 2027, I hope you discover new happiness, achieve
+                        everything you've been dreaming about, and find
+                        countless reasons to smile.
+                    </p>
+
+                    <!-- PERSONALIZE THIS LETTER -->
+                    <p class="personal-message">
+                        [Add your own personal memory or something special
+                        you want to tell her here. Make this part yours!]
+                    </p>
+
+                    <p>
+                        No matter how much things change, I hope we keep
+                        collecting memories, laughing at nonsense, and
+                        making life a little more beautiful together.
+                    </p>
+
+                    <p class="letter-signoff">
+                        With lots of love,<br>
+                        <span>Your Favourite Bestie ♡</span>
+                    </p>
+                </div>
+
+                <div class="letter-bottom">MADE WITH LOVE · 2027</div>
+            </div>
+
+        </section>
+
+
+        <!-- PAGE 4: WHY YOU'RE MY BESTIE -->
+        <section class="page reasons-section" id="reasons">
+
+            <div class="section-heading">
+                <span class="eyebrow">A REMINDER OF HOW SPECIAL YOU ARE</span>
+
+                <h2>8 Reasons Why<br>
+                    <span>You're Irreplaceable</span>
+                </h2>
+
+                <p>
+                    Eight little reasons. A million more that words
+                    could never fully explain.
+                </p>
+            </div>
+
+            <div class="reasons-grid">
+
+                <article class="reason-card">
+                    <span class="reason-number">01</span>
+                    <div class="reason-icon">🌷</div>
+                    <h3>Your beautiful smile</h3>
+                    <p>Your smile makes even the toughest days feel lighter.</p>
+                </article>
+
+                <article class="reason-card">
+                    <span class="reason-number">02</span>
+                    <div class="reason-icon">💗</div>
+                    <h3>You're always there</h3>
+                    <p>Thank you for being someone I can always count on.</p>
+                </article>
+
+                <article class="reason-card">
+                    <span class="reason-number">03</span>
+                    <div class="reason-icon">✨</div>
+                    <h3>Our endless memories</h3>
+                    <p>Every moment with you becomes a memory worth keeping.</p>
+                </article>
+
+                <article class="reason-card">
+                    <span class="reason-number">04</span>
+                    <div class="reason-icon">🦋</div>
+                    <h3>Your lovely heart</h3>
+                    <p>You make the world a kinder and happier place.</p>
+                </article>
+
+                <article class="reason-card">
+                    <span class="reason-number">05</span>
+                    <div class="reason-icon">🌙</div>
+                    <h3>Our random talks</h3>
+                    <p>Even the most random conversations mean everything.</p>
+                </article>
+
+                <article class="reason-card">
+                    <span class="reason-number">06</span>
+                    <div class="reason-icon">🎀</div>
+                    <h3>You understand me</h3>
+                    <p>Sometimes you understand things without needing words.</p>
+                </article>
+
+                <article class="reason-card">
+                    <span class="reason-number">07</span>
+                    <div class="reason-icon">💫</div>
+                    <h3>You inspire me</h3>
+                    <p>You remind me that wonderful people still exist.</p>
+                </article>
+
+                <article class="reason-card">
+                    <span class="reason-number">08</span>
+                    <div class="reason-icon">❤️</div>
+                    <h3>Simply being YOU</h3>
+                    <p>You're one of the best things in my life. Never change.</p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- PAGE 5: NEW YEAR WISHES -->
+        <section class="page wishes-section" id="wishes">
+
+            <div class="wishes-content">
+
+                <span class="eyebrow">A NEW CHAPTER BEGINS</span>
+
+                <div class="wish-sparkle">✧ ✦ ✧</div>
+
+                <h2>
+                    A New Year,<br>
+                    <span>A Thousand New Memories</span>
+                </h2>
+
+                <p class="wish-intro">
+                    May 2027 bring you the happiness you deserve,
+                    the opportunities you've been waiting for,
+                    and beautiful moments you'll remember forever.
+                </p>
+
+                <div class="wish-list">
+                    <p>✨ May your dreams find their way to reality.</p>
+                    <p>🌷 May you always have reasons to smile.</p>
+                    <p>💗 May your heart always feel loved.</p>
+                    <p>🦋 May every new beginning bring something beautiful.</p>
+                    <p>🌙 And may our friendship make many more memories!</p>
+                </div>
+
+                <button class="primary-btn surprise-btn" id="surpriseBtn">
+                    One Last Surprise ♡
+                </button>
+
+                <!-- Hidden surprise -->
+                <div class="hidden-message" id="hiddenMessage"
+                     aria-live="polite" hidden>
+
+                    <div class="hidden-heart">💗</div>
+
+                    <h3>One Little Thing...</h3>
+
+                    <p>
+                        Out of all the people I could have met,
+                        I'm so glad our paths crossed.
+                    </p>
+
+                    <p>
+                        You're not just a part of my memories;
+                        you're one of the reasons they're beautiful.
+                        Thank you for being YOU.
+                    </p>
+
+                    <!-- PERSONALIZE YOUR FINAL MESSAGE -->
+                    <p class="custom-final">
+                        [Write one special promise or inside joke here.]
+                    </p>
+
+                    <h3>Happy New Year 2027, Bestie! 🎆</h3>
+
+                    <p>Here's to another year of us! ♡</p>
+
+                </div>
+
+            </div>
+
+            <div class="final-footer">
+                MADE ESPECIALLY FOR YOU · WITH LOVE ♡
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>Made with 💗 for my favourite bestie.</p>
+        <p>Cheers to 2027! ✨</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
